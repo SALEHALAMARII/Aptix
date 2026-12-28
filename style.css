@@ -356,3 +356,5 @@ mark.coral{background:var(--coral-deep)}
 .footer-links a:hover{color:var(--coral)}
 @media(max-width:860px){.process::after,.rtl .process::after{background:linear-gradient(var(--cyan),var(--coral))}}
 @media(max-width:640px){.hero-visual::before{width:150px;height:150px}.capabilities-track span::before{margin-inline-end:7px}}
+@media(max-width:860px){.project:nth-of-type(even) .project-media{order:0}}
+@media(min-width:861px){.project:nth-of-type(even){grid-template-columns:1fr 1.55fr;padding-top:26px}}
