@@ -3,58 +3,77 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="APTIX شركة رقمية لتطوير المواقع، تطبيقات الجوال، تطبيقات سطح المكتب، المتاجر الإلكترونية وأنظمة الإدارة للشركات في اليمن والسعودية والخليج." />
+  <title>أبتكس APTIX | مواقع وتطبيقات ومنيو رقمي في السعودية</title>
+  <meta name="description" content="أبتكس شركة حلول برمجية تخدم المشاريع في السعودية: مواقع إلكترونية، منيو رقمي للكوفيهات والمطاعم، متاجر، تطبيقات وأنظمة إدارة. استشارة مجانية قبل البدء." />
   <meta name="theme-color" content="#070B14" />
-  <meta property="og:title" content="APTIX — Digital Product Studio" />
-  <meta property="og:description" content="نبني مواقع، تطبيقات، متاجر إلكترونية وأنظمة إدارة باحترافية للشركات ورواد الأعمال في اليمن والسعودية والخليج." />
+
+  <!-- بطاقة المعاينة عند مشاركة الرابط في واتساب وغيره. غيّر الدومين هنا إذا تغيّر رابط الموقع -->
+  <link rel="canonical" href="https://aptix-website.netlify.app/" />
   <meta property="og:type" content="website" />
-  <title>APTIX — Digital Product Studio</title>
+  <meta property="og:locale" content="ar_SA" />
+  <meta property="og:site_name" content="APTIX" />
+  <meta property="og:url" content="https://aptix-website.netlify.app/" />
+  <meta property="og:title" content="أبتكس | حلول رقمية احترافية للشركات في السعودية" />
+  <meta property="og:description" content="مواقع، منيو رقمي، متاجر، تطبيقات وأنظمة إدارة للمشاريع في السعودية. استشارة مجانية قبل البدء." />
+  <meta property="og:image" content="https://aptix-website.netlify.app/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="assets/aptix-icon.png" />
   <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body class="rtl">
-  <div class="bg-glow glow-1"></div>
-  <div class="bg-glow glow-2"></div>
 
-  <header class="header">
+  <!-- أيقونات الموقع -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs><linearGradient id="ga" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1EC8FF"/><stop offset=".5" stop-color="#5B8CFF"/><stop offset="1" stop-color="#7C4DFF"/></linearGradient><linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1B6FB5"/><stop offset="1" stop-color="#4B32A8"/></linearGradient></defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7.500 8 6 8-6"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2.200a9.700 9.700 0 0 0-8.300 14.700L2.300 21.800l5-1.300A9.700 9.700 0 1 0 12 2.200Zm0 17.700a8 8 0 0 1-4.100-1.100l-.3-.2-3 .8.800-2.900-.2-.3A8 8 0 1 1 12 19.900Zm4.400-6c-.2-.1-1.400-.7-1.600-.8-.2-.1-.4-.1-.5.1l-.8.900c-.1.200-.3.200-.5.100a6.500 6.500 0 0 1-3.300-2.800c-.2-.4.300-.4.700-1.300 0-.1 0-.3 0-.4l-.8-1.800c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.100-.7.300-.8.800-1 1.800-.6 2.900a9 9 0 0 0 4.700 4.700c1.700.7 2.400.6 3.200.4.500-.1 1.400-.6 1.600-1.100.2-.6.200-1 .1-1.100l-.5-.2Z"/></symbol>
+  </svg>
+
+  <header class="header" id="header">
     <div class="container navbar">
-      <a href="#home" class="logo" aria-label="APTIX Home">
-        <img src="assets/aptix-logo.png" alt="APTIX Logo" />
-      </a>
+      <a href="#home" class="logo" aria-label="APTIX"><img src="assets/aptix-logo.png" alt="APTIX" width="523" height="109" /></a>
 
       <nav class="nav" id="navMenu" aria-label="Main navigation">
         <a href="#home" data-i18n="navHome">الرئيسية</a>
         <a href="#services" data-i18n="navServices">الخدمات</a>
+        <a href="#work" data-i18n="navWork">أعمالنا</a>
         <a href="#solutions" data-i18n="navSolutions">الحلول</a>
         <a href="#about" data-i18n="navAbout">من نحن</a>
         <a href="#process" data-i18n="navProcess">آلية العمل</a>
-        <a href="#quote" data-i18n="navQuote">ابدأ مناقشة المشروع</a>
-        <button class="lang-btn mobile-lang" id="langToggle" type="button">EN</button>
+        <a href="#quote" class="nav-only-mobile" data-i18n="navQuote">ابدأ مشروعك</a>
       </nav>
 
       <div class="nav-actions">
-        <a href="#quote" class="nav-cta" data-i18n="navCta">ابدأ مشروعك</a>
-        <button class="lang-btn desktop-lang" id="desktopLangToggle" type="button">EN</button>
-        <button class="menu-btn" id="menuBtn" aria-label="Menu" type="button">
-          <span></span><span></span>
-        </button>
+        <button class="lang-btn" id="langToggle" type="button" aria-label="Change language">EN</button>
+        <a href="#quote" class="btn btn-primary btn-sm nav-cta" data-i18n="navQuote">ابدأ مشروعك</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navMenu" type="button"><span></span><span></span></button>
       </div>
     </div>
   </header>
+
+  <div class="bg-glow glow-1" aria-hidden="true"></div>
+  <div class="bg-glow glow-2" aria-hidden="true"></div>
+  <div class="bg-glow glow-3" aria-hidden="true"></div>
 
   <main>
     <section class="hero" id="home">
       <div class="container hero-grid">
         <div class="hero-content reveal">
           <div class="section-badge" data-i18n="studioBadge">استوديو رقمي لتطوير المنتجات البرمجية</div>
-          <h1 data-i18n="heroTitle">نبني حلولًا رقمية احترافية للشركات في اليمن والخليج</h1>
+          <h1><span data-i18n="heroTitle">نبني حلولًا رقمية احترافية للشركات</span> <em class="hl" data-i18n="heroTitleHl">في السعودية</em></h1>
           <p data-i18n="heroDesc">APTIX تساعد الشركات ورواد الأعمال على تحويل الأفكار إلى مواقع ويب، تطبيقات جوال، تطبيقات سطح مكتب، متاجر إلكترونية وأنظمة إدارة قابلة للتوسع.</p>
           <div class="hero-buttons">
-            <a href="#quote" class="btn btn-primary" data-i18n="heroBtn1">اابدأ مناقشة المشروع</a>
+            <a href="#quote" class="btn btn-primary" data-i18n="heroBtn1">ابدأ مناقشة مشروعك</a>
             <a href="#services" class="btn btn-secondary" data-i18n="heroBtn2">استكشف الخدمات</a>
           </div>
           <div class="hero-trust">
@@ -88,107 +107,216 @@
     </section>
 
     <section class="capabilities" aria-label="Capabilities">
-      <div class="capabilities-track">
-        <span data-i18n="cap1">مواقع إلكترونية</span>
-        <span data-i18n="cap2">تطبيقات جوال</span>
-        <span data-i18n="cap3">تطبيقات سطح مكتب</span>
-        <span data-i18n="cap4">متاجر إلكترونية</span>
-        <span data-i18n="cap5">أنظمة إدارة</span>
-        <span data-i18n="cap6">حلول تقنية</span>
+      <div class="container capabilities-track">
+        <span data-i18n="cap1">مواقع إلكترونية</span><span data-i18n="cap2">تطبيقات جوال</span><span data-i18n="cap4">متاجر إلكترونية</span><span data-i18n="cap5">أنظمة إدارة</span><span data-i18n="cap3">تطبيقات سطح مكتب</span><span data-i18n="cap6">حلول تقنية</span><span data-i18n="cap7">منيو رقمي</span>
       </div>
     </section>
 
     <section class="section" id="services">
       <div class="container">
         <div class="section-heading reveal">
-          <div class="section-badge" data-i18n="servicesBadge">الخدمات</div>
-          <h2 data-i18n="servicesTitle">خدمات برمجية متكاملة من الفكرة حتى الإطلاق</h2>
-          <p data-i18n="servicesSubtitle">نركز على بناء حلول عملية تناسب السوق اليمني والسعودي والخليجي، مع واجهات حديثة وسهولة استخدام عالية.</p>
+          <h2><span data-i18n="servicesTitle">خدمات برمجية متكاملة</span> <em class="hl" data-i18n="servicesTitleHl">من الفكرة حتى الإطلاق</em></h2>
+          <p data-i18n="servicesSubtitle">حلول عملية تناسب السوق السعودي، بواجهات حديثة وسهولة استخدام عالية.</p>
         </div>
 
         <div class="services-grid">
-          <article class="service-card reveal"><div class="service-icon">01</div><h3 data-i18n="service1Title">تطوير مواقع الويب</h3><p data-i18n="service1Desc">مواقع تعريفية، صفحات هبوط، منصات أعمال ومواقع شركات بتصميم سريع ومتوافق مع الجوال.</p></article>
-          <article class="service-card reveal"><div class="service-icon">02</div><h3 data-i18n="service2Title">تطبيقات الجوال</h3><p data-i18n="service2Desc">تطبيقات Android و iOS بواجهات سهلة وتجربة استخدام مناسبة للعملاء والموظفين.</p></article>
-          <article class="service-card reveal"><div class="service-icon">03</div><h3 data-i18n="service3Title">تطبيقات سطح المكتب</h3><p data-i18n="service3Desc">حلول Windows وأنظمة تشغيل داخلية للمكاتب، المحلات، المخازن والعمليات اليومية.</p></article>
-          <article class="service-card reveal"><div class="service-icon">04</div><h3 data-i18n="service4Title">المتاجر الإلكترونية</h3><p data-i18n="service4Desc">متاجر لعرض المنتجات وإدارة الطلبات وربط الواتساب أو وسائل الدفع عند الحاجة.</p></article>
-          <article class="service-card reveal"><div class="service-icon">05</div><h3 data-i18n="service5Title">أنظمة الإدارة</h3><p data-i18n="service5Desc">أنظمة مخصصة لإدارة العملاء، الموظفين، المبيعات، المخزون، الفواتير والتقارير.</p></article>
-          <article class="service-card reveal"><div class="service-icon">06</div><h3 data-i18n="service6Title">الحلول التقنية</h3><p data-i18n="service6Desc">تحليل الاحتياج، تحسين العمليات، الأتمتة، الربط بين الأنظمة والاستشارات التقنية.</p></article>
+          <article class="service-card s-web reveal">
+            <div class="service-copy">
+              <p class="service-tag" data-i18n="service1Tag">للشركات والمشاريع</p>
+              <h3 data-i18n="service1Title">تطوير مواقع الويب</h3>
+              <p data-i18n="service1Desc">مواقع تعريفية، صفحات هبوط، منصات أعمال ومواقع شركات بتصميم سريع ومتوافق مع الجوال.</p>
+              <ul class="ticks">
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="service1P1">سريع التصفح</span></li>
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="service1P2">متوافق مع الجوال</span></li>
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="service1P3">عربي وإنجليزي</span></li>
+              </ul>
+              <a class="btn btn-line btn-sm" target="_blank" rel="noopener" href="https://wa.me/966579428744?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A" data-i18n="service1Btn">اطلب موقعك</a>
+            </div>
+            <div class="service-art" aria-hidden="true"><svg viewBox="6 32 268 178"><g class="sh"><rect x="26" y="38" width="228" height="150" rx="12" fill="#04070E" stroke="#7B89A6" stroke-width="2"/><rect x="34" y="46" width="212" height="134" rx="5" fill="#F6F9FD" /></g><path d="M10 190h260v5a9 9 0 0 1-9 9H19a9 9 0 0 1-9-9Z" fill="#A9B5CA" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><rect x="116" y="190" width="48" height="5" rx="2.5" fill="#6D7992" /><rect x="34" y="46" width="212" height="17" rx="5" fill="#fff" /><circle cx="43" cy="54.5" r="2.5" fill="#E88764" /><circle cx="51" cy="54.5" r="2.5" fill="#1EA9F0" /><rect x="150" y="52" width="16" height="5" rx="2.5" fill="#DCE8F4" /><rect x="172" y="52" width="16" height="5" rx="2.5" fill="#DCE8F4" /><rect x="194" y="52" width="16" height="5" rx="2.5" fill="#DCE8F4" /><rect x="218" y="50" width="22" height="9" rx="4.5" fill="#12305E" /><rect x="34" y="63" width="212" height="66" rx="0" fill="#12305E" /><rect x="144" y="75" width="90" height="9" rx="4.5" fill="#fff" /><rect x="164" y="89" width="70" height="9" rx="4.5" fill="#fff" /><rect x="174" y="108" width="60" height="13" rx="6.5" fill="#E88764" /><rect x="48" y="73" width="80" height="46" rx="6" fill="#1EA9F0" /><circle cx="108" cy="86" r="7" fill="#FFE1B8" /><path d="M48 113l22-24 16 16 10-8 32 22H54a6 6 0 0 1-6-6Z" fill="#0B5C99" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><rect x="44" y="138" width="60" height="34" rx="6" fill="#fff" stroke="#DCE8F4"/><circle cx="92" cy="149" r="5" fill="#1EA9F0" /><rect x="54" y="146" width="28" height="5" rx="2.5" fill="#9DB2CE" /><rect x="54" y="158" width="42" height="4" rx="2" fill="#DCE8F4" /><rect x="110" y="138" width="60" height="34" rx="6" fill="#fff" stroke="#DCE8F4"/><circle cx="158" cy="149" r="5" fill="#E88764" /><rect x="120" y="146" width="28" height="5" rx="2.5" fill="#9DB2CE" /><rect x="120" y="158" width="42" height="4" rx="2" fill="#DCE8F4" /><rect x="176" y="138" width="60" height="34" rx="6" fill="#fff" stroke="#DCE8F4"/><circle cx="224" cy="149" r="5" fill="#7C4DFF" /><rect x="186" y="146" width="28" height="5" rx="2.5" fill="#9DB2CE" /><rect x="186" y="158" width="42" height="4" rx="2" fill="#DCE8F4" /></svg></div>
+          </article>
+
+          <article class="service-card s-app reveal">
+            <div class="service-copy">
+              <p class="service-tag" data-i18n="service2Tag">Android و iOS</p>
+              <h3 data-i18n="service2Title">تطبيقات الجوال</h3>
+              <p data-i18n="service2Desc">تطبيقات Android و iOS بواجهات سهلة وتجربة استخدام مناسبة للعملاء والموظفين.</p>
+              <ul class="ticks">
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="service2P1">واجهات سهلة</span></li>
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="service2P2">للعملاء والموظفين</span></li>
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="service2P3">بهوية مشروعك</span></li>
+              </ul>
+              <a class="btn btn-line btn-sm" target="_blank" rel="noopener" href="https://wa.me/966579428744?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%AC%D9%88%D8%A7%D9%84" data-i18n="service2Btn">اطلب تطبيقك</a>
+            </div>
+            <div class="service-art" aria-hidden="true"><svg viewBox="34 8 204 222"><g transform="rotate(-9 92 130)" class="sh"><rect x="48" y="46" width="88" height="172" rx="17" fill="#04070E" stroke="#7B89A6" stroke-width="2"/><rect x="53" y="51" width="78" height="162" rx="12" fill="#12305E" /><circle cx="92" cy="92" r="20" fill="#1EA9F0" /><path d="m83 92 7 7 12-14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><rect x="67" y="124" width="50" height="7" rx="3.5" fill="#fff" /><rect x="74" y="137" width="36" height="5" rx="2.5" fill="#6F8DB8" /><rect x="66" y="180" width="52" height="16" rx="8" fill="#E88764" /></g><g transform="rotate(5 178 120)" class="sh"><rect x="124" y="16" width="106" height="208" rx="20" fill="#04070E" stroke="#7B89A6" stroke-width="2"/><rect x="130" y="22" width="94" height="196" rx="14" fill="#F6F9FD" /><rect x="160" y="26" width="34" height="6" rx="3" fill="#04070E" /><text x="196" y="51" font-size="11" font-weight="700" fill="#12305E" text-anchor="middle" data-i18n="artHello">أهلًا بك</text><circle cx="144" cy="47" r="7" fill="#E88764" /><rect x="138" y="62" width="78" height="46" rx="10" fill="url(#ga)"/><rect x="168" y="72" width="40" height="6" rx="3" fill="#fff" /><rect x="182" y="84" width="26" height="5" rx="2.5" fill="#CFE3FF" /><circle cx="152" cy="85" r="10" fill="#ffffff44" /><rect x="138" y="116" width="36" height="34" rx="9" fill="#fff" stroke="#DCE8F4"/><rect x="149" y="123" width="14" height="14" rx="5" fill="#1EA9F0" /><rect x="147" y="141" width="18" height="3.5" rx="1.7" fill="#B9CADF" /><rect x="180" y="116" width="36" height="34" rx="9" fill="#fff" stroke="#DCE8F4"/><rect x="191" y="123" width="14" height="14" rx="5" fill="#E88764" /><rect x="189" y="141" width="18" height="3.5" rx="1.7" fill="#B9CADF" /><rect x="138" y="156" width="36" height="34" rx="9" fill="#fff" stroke="#DCE8F4"/><rect x="149" y="163" width="14" height="14" rx="5" fill="#7C4DFF" /><rect x="147" y="181" width="18" height="3.5" rx="1.7" fill="#B9CADF" /><rect x="180" y="156" width="36" height="34" rx="9" fill="#fff" stroke="#DCE8F4"/><rect x="191" y="163" width="14" height="14" rx="5" fill="#2FB38A" /><rect x="189" y="181" width="18" height="3.5" rx="1.7" fill="#B9CADF" /><rect x="138" y="197" width="78" height="14" rx="7" fill="#12305E" /><circle cx="152" cy="204" r="3" fill="#E88764" /><circle cx="177" cy="204" r="3" fill="#7F9AC2" /><circle cx="202" cy="204" r="3" fill="#7F9AC2" /></g></svg></div>
+          </article>
+
+          <article class="service-card s-store reveal">
+            <div class="service-copy">
+              <p class="service-tag" data-i18n="service4Tag">للمتاجر والتجارة</p>
+              <h3 data-i18n="service4Title">المتاجر الإلكترونية</h3>
+              <p data-i18n="service4Desc">متاجر لعرض المنتجات وإدارة الطلبات وربط الواتساب أو وسائل الدفع عند الحاجة.</p>
+              <ul class="ticks">
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="service4P1">عرض المنتجات</span></li>
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="service4P2">إدارة الطلبات</span></li>
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="service4P3">ربط واتساب والدفع</span></li>
+              </ul>
+              <a class="btn btn-line btn-sm" target="_blank" rel="noopener" href="https://wa.me/966579428744?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D9%85%D8%AA%D8%AC%D8%B1%20%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A" data-i18n="service4Btn">اطلب متجرك</a>
+            </div>
+            <div class="service-art" aria-hidden="true"><svg viewBox="38 12 214 216"><g class="sh"><rect x="46" y="20" width="166" height="200" rx="16" fill="#04070E" stroke="#7B89A6" stroke-width="2"/><rect x="52" y="26" width="154" height="188" rx="11" fill="#F6F9FD" /></g><rect x="52" y="26" width="154" height="28" rx="11" fill="#12305E" /><rect x="52" y="42" width="154" height="12" rx="0" fill="#12305E" /><text x="180" y="44" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" data-i18n="artShop">متجرك</text><rect x="64" y="35" width="56" height="10" rx="5" fill="#2C4C7F" /><rect x="62" y="62" width="62" height="66" rx="9" fill="#fff" stroke="#DCE8F4"/><rect x="67" y="67" width="52" height="36" rx="6" fill="#EAF2FA" /><g transform="translate(93 85)"><path d="M-11-3h22l2 15h-26Z" fill="#E88764" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M-5-3v-3a5 5 0 0 1 10 0v3" fill="none" stroke="#B9502C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g><rect x="70" y="111" width="16" height="9" rx="4.5" fill="#B9502C" /><text x="78" y="118" font-size="7" font-weight="700" fill="#fff" text-anchor="middle">79</text><rect x="92" y="113" width="24" height="5" rx="2.5" fill="#9DB2CE" /><rect x="134" y="62" width="62" height="66" rx="9" fill="#fff" stroke="#DCE8F4"/><rect x="139" y="67" width="52" height="36" rx="6" fill="#EAF2FA" /><g transform="translate(165 85)"><rect x="-5" y="-15" width="10" height="30" rx="3" fill="#5C7FB0" /><circle cx="0" cy="0" r="9" fill="#12305E" /><path d="M0-4v4l3 2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></g><rect x="142" y="111" width="16" height="9" rx="4.5" fill="#B9502C" /><text x="150" y="118" font-size="7" font-weight="700" fill="#fff" text-anchor="middle">240</text><rect x="164" y="113" width="24" height="5" rx="2.5" fill="#9DB2CE" /><rect x="62" y="136" width="62" height="66" rx="9" fill="#fff" stroke="#DCE8F4"/><rect x="67" y="141" width="52" height="36" rx="6" fill="#EAF2FA" /><g transform="translate(93 159)"><path d="M-11 6V0a11 11 0 0 1 22 0v6" fill="none" stroke="#12305E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><rect x="-14" y="1" width="7" height="12" rx="3" fill="#E88764" /><rect x="7" y="1" width="7" height="12" rx="3" fill="#E88764" /></g><rect x="70" y="185" width="16" height="9" rx="4.5" fill="#B9502C" /><text x="78" y="192" font-size="7" font-weight="700" fill="#fff" text-anchor="middle">185</text><rect x="92" y="187" width="24" height="5" rx="2.5" fill="#9DB2CE" /><rect x="134" y="136" width="62" height="66" rx="9" fill="#fff" stroke="#DCE8F4"/><rect x="139" y="141" width="52" height="36" rx="6" fill="#EAF2FA" /><g transform="translate(165 159)"><rect x="-3" y="-15" width="6" height="6" rx="1.5" fill="#B9502C" /><rect x="-7" y="-9" width="14" height="23" rx="4" fill="#1EA9F0" /><rect x="-7" y="-1" width="14" height="7" rx="0" fill="#fff" /></g><rect x="142" y="185" width="16" height="9" rx="4.5" fill="#B9502C" /><text x="150" y="192" font-size="7" font-weight="700" fill="#fff" text-anchor="middle">45</text><rect x="164" y="187" width="24" height="5" rx="2.5" fill="#9DB2CE" /><g class="sh"><circle cx="216" cy="176" r="30" fill="#E88764" /><path d="M201 164h5l5 17h15l4-12h-21" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><circle cx="214" cy="188" r="2.6" fill="#fff" /><circle cx="225" cy="188" r="2.6" fill="#fff" /><circle cx="238" cy="154" r="10" fill="#12305E" stroke="#fff" stroke-width="2"/><text x="238" y="158" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text></g></svg></div>
+          </article>
+
+          <article class="service-card s-sys reveal">
+            <div class="service-copy">
+              <p class="service-tag" data-i18n="service5Tag">لإدارة شغلك اليومي</p>
+              <h3 data-i18n="service5Title">أنظمة الإدارة</h3>
+              <p data-i18n="service5Desc">أنظمة مخصصة لإدارة العملاء، الموظفين، المبيعات، المخزون، الفواتير والتقارير.</p>
+              <ul class="ticks">
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="service5P1">المبيعات والمخزون</span></li>
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="service5P2">الفواتير</span></li>
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="service5P3">تقارير واضحة</span></li>
+              </ul>
+              <a class="btn btn-line btn-sm" target="_blank" rel="noopener" href="https://wa.me/966579428744?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D9%86%D8%B8%D8%A7%D9%85%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9" data-i18n="service5Btn">اطلب نظامك</a>
+            </div>
+            <div class="service-art" aria-hidden="true"><svg viewBox="8 22 262 196"><g class="sh"><rect x="14" y="28" width="238" height="168" rx="14" fill="#04070E" stroke="#7B89A6" stroke-width="2"/><rect x="20" y="34" width="226" height="156" rx="9" fill="#F6F9FD" /></g><path d="M212 34h25a9 9 0 0 1 9 9v138a9 9 0 0 1-9 9h-25Z" fill="#12305E" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="229" cy="50" r="6" fill="#E88764" /><rect x="220" y="70" width="18" height="5" rx="2.5" fill="#fff" /><rect x="220" y="86" width="18" height="5" rx="2.5" fill="#5876A5" /><rect x="220" y="102" width="18" height="5" rx="2.5" fill="#5876A5" /><rect x="220" y="118" width="18" height="5" rx="2.5" fill="#5876A5" /><rect x="30" y="44" width="56" height="32" rx="7" fill="#fff" stroke="#DCE8F4"/><rect x="52" y="51" width="26" height="4" rx="2" fill="#9DB2CE" /><text x="68" y="70" font-size="11" font-weight="700" fill="#12305E" text-anchor="middle">128</text><circle cx="42" cy="60" r="5" fill="#1EA9F0" /><rect x="90" y="44" width="56" height="32" rx="7" fill="#fff" stroke="#DCE8F4"/><rect x="112" y="51" width="26" height="4" rx="2" fill="#9DB2CE" /><text x="128" y="70" font-size="11" font-weight="700" fill="#12305E" text-anchor="middle">46</text><circle cx="102" cy="60" r="5" fill="#E88764" /><rect x="150" y="44" width="56" height="32" rx="7" fill="#fff" stroke="#DCE8F4"/><rect x="172" y="51" width="26" height="4" rx="2" fill="#9DB2CE" /><text x="188" y="70" font-size="11" font-weight="700" fill="#12305E" text-anchor="middle">12</text><circle cx="162" cy="60" r="5" fill="#2FB38A" /><rect x="56" y="84" width="150" height="72" rx="8" fill="#fff" stroke="#DCE8F4"/><path d="M30 84h18M30 98h18M30 112h18M30 126h18M30 140h18" fill="none" stroke="#DCE8F4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><rect x="66" y="126" width="10" height="20" rx="3" fill="#1EA9F0" /><rect x="83" y="115" width="10" height="31" rx="3" fill="#1EA9F0" /><rect x="100" y="120" width="10" height="26" rx="3" fill="#1EA9F0" /><rect x="117" y="106" width="10" height="40" rx="3" fill="#1EA9F0" /><rect x="134" y="94" width="10" height="52" rx="3" fill="#E88764" /><rect x="151" y="109" width="10" height="37" rx="3" fill="#1EA9F0" /><path d="M170 138l10-14 8 6 12-24" fill="none" stroke="#7C4DFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><rect x="30" y="163" width="176" height="8" rx="4" fill="#E6EEF7" /><rect x="30" y="176" width="176" height="8" rx="4" fill="#E6EEF7" /><g class="sh"><rect x="172" y="140" width="92" height="72" rx="14" fill="#fff" /><circle cx="202" cy="176" r="18" fill="none" stroke="#DCE8F4" stroke-width="9"/><circle cx="202" cy="176" r="18" fill="none" stroke="#E88764" stroke-width="9" stroke-dasharray="78 113" transform="rotate(-90 202 176)"/><rect x="230" y="165" width="24" height="5" rx="2.5" fill="#9DB2CE" /><rect x="230" y="177" width="18" height="5" rx="2.5" fill="#DCE8F4" /></g></svg></div>
+          </article>
+
+          <article class="service-card s-desk reveal">
+            <div class="service-copy">
+              <p class="service-tag" data-i18n="service3Tag">للمكاتب والمحلات</p>
+              <h3 data-i18n="service3Title">تطبيقات سطح المكتب</h3>
+              <p data-i18n="service3Desc">حلول Windows وأنظمة تشغيل داخلية للمكاتب، المحلات، المخازن والعمليات اليومية.</p>
+              <ul class="ticks">
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="service3P1">يعمل على Windows</span></li>
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="service3P2">للمخازن والمكاتب</span></li>
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="service3P3">للعمليات اليومية</span></li>
+              </ul>
+              <a class="btn btn-line btn-sm" target="_blank" rel="noopener" href="https://wa.me/966579428744?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%B3%D8%B7%D8%AD%20%D9%85%D9%83%D8%AA%D8%A8" data-i18n="service3Btn">اطلب برنامجك</a>
+            </div>
+            <div class="service-art" aria-hidden="true"><svg viewBox="12 12 256 200"><g class="sh"><rect x="18" y="18" width="244" height="156" rx="12" fill="#04070E" stroke="#7B89A6" stroke-width="2"/><rect x="25" y="25" width="230" height="142" rx="6" fill="url(#gd)"/></g><path d="M118 175h44l6 26h-56Z" fill="#7B87A0" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><rect x="92" y="200" width="96" height="8" rx="4" fill="#A9B5CA" /><rect x="42" y="38" width="196" height="112" rx="7" fill="#F6F9FD" /><path d="M42 54V45a7 7 0 0 1 7-7h182a7 7 0 0 1 7 7v9Z" fill="#12305E" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="m50 43 6 6m0-6-6 6M66 46h6" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><rect x="80" y="43" width="6" height="6" rx="1" fill="none" stroke="#fff" stroke-width="1.6"/><text x="210" y="50" font-size="9.5" font-weight="700" fill="#fff" text-anchor="middle" data-i18n="artInv">الفواتير</text><rect x="52" y="62" width="176" height="17" rx="4" fill="#EAF2FA" /><rect x="192" y="68" width="28" height="5" rx="2.5" fill="#7F9AC2" /><rect x="146" y="68" width="34" height="5" rx="2.5" fill="#C9D8EA" /><rect x="112" y="68" width="22" height="5" rx="2.5" fill="#C9D8EA" /><rect x="60" y="66" width="32" height="9" rx="4.5" fill="#2FB38A" /><rect x="52" y="82" width="176" height="17" rx="4" fill="#fff" /><rect x="192" y="88" width="28" height="5" rx="2.5" fill="#7F9AC2" /><rect x="146" y="88" width="34" height="5" rx="2.5" fill="#DCE8F4" /><rect x="112" y="88" width="22" height="5" rx="2.5" fill="#DCE8F4" /><rect x="60" y="86" width="32" height="9" rx="4.5" fill="#E88764" /><rect x="52" y="102" width="176" height="17" rx="4" fill="#EAF2FA" /><rect x="192" y="108" width="28" height="5" rx="2.5" fill="#7F9AC2" /><rect x="146" y="108" width="34" height="5" rx="2.5" fill="#C9D8EA" /><rect x="112" y="108" width="22" height="5" rx="2.5" fill="#C9D8EA" /><rect x="60" y="106" width="32" height="9" rx="4.5" fill="#2FB38A" /><rect x="52" y="122" width="176" height="17" rx="4" fill="#fff" /><rect x="192" y="128" width="28" height="5" rx="2.5" fill="#7F9AC2" /><rect x="146" y="128" width="34" height="5" rx="2.5" fill="#DCE8F4" /><rect x="112" y="128" width="22" height="5" rx="2.5" fill="#DCE8F4" /><rect x="60" y="126" width="32" height="9" rx="4.5" fill="#1EA9F0" /></svg></div>
+          </article>
+
+          <article class="service-card s-tech reveal">
+            <div class="service-copy">
+              <p class="service-tag" data-i18n="service6Tag">لتحسين وربط أنظمتك</p>
+              <h3 data-i18n="service6Title">الحلول التقنية</h3>
+              <p data-i18n="service6Desc">تحليل الاحتياج، تحسين العمليات، الأتمتة، الربط بين الأنظمة والاستشارات التقنية.</p>
+              <ul class="ticks">
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="service6P1">أتمتة المهام</span></li>
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="service6P2">ربط الأنظمة</span></li>
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="service6P3">استشارات تقنية</span></li>
+              </ul>
+              <a class="btn btn-line btn-sm" target="_blank" rel="noopener" href="https://wa.me/966579428744?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%AD%D9%84%D9%88%D9%84%20%D8%AA%D9%82%D9%86%D9%8A%D8%A9" data-i18n="service6Btn">اطلب استشارة</a>
+            </div>
+            <div class="service-art" aria-hidden="true"><svg viewBox="20 24 240 194"><path d="M140 120 56 60" fill="none" stroke="#5BC4F5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="flow" stroke-dasharray="5 7"/><path d="M140 120 224 60" fill="none" stroke="#E88764" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="flow" stroke-dasharray="5 7"/><path d="M140 120 56 184" fill="none" stroke="#5BC4F5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="flow" stroke-dasharray="5 7"/><path d="M140 120 224 184" fill="none" stroke="#E88764" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="flow" stroke-dasharray="5 7"/><g class="sh"><rect x="26" y="30" width="48" height="48" rx="14" fill="#fff" /><g transform="translate(50 54)"><path d="M-10-8h20a3 3 0 0 1 3 3V4a3 3 0 0 1-3 3H-2l-6 6V7h-2a3 3 0 0 1-3-3v-9a3 3 0 0 1 3-3Z" fill="#E88764" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g></g><g class="sh"><rect x="206" y="30" width="48" height="48" rx="14" fill="#fff" /><g transform="translate(230 54)"><rect x="-12" y="-12" width="24" height="24" rx="4" fill="none" stroke="#2FB38A" stroke-width="2.6"/><path d="M-12-4h24M-12 4h24M-4-12v24" fill="none" stroke="#2FB38A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></g></g><g class="sh"><rect x="26" y="164" width="48" height="48" rx="14" fill="#fff" /><g transform="translate(50 188)"><path d="M-11 10V0M-3 10v-18M5 10V-3M12 10v-10" fill="none" stroke="#1EA9F0" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" /></g></g><g class="sh"><rect x="206" y="164" width="48" height="48" rx="14" fill="#fff" /><g transform="translate(230 188)"><path d="M-9 5v-5a9 9 0 0 1 18 0v5l3 4h-24Z" fill="#7C4DFF" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="0" cy="12" r="3" fill="#7C4DFF" /></g></g><g class="sh"><circle cx="140" cy="120" r="46" fill="url(#ga)"/><circle cx="140" cy="120" r="16" fill="none" stroke="#fff" stroke-width="7"/><rect x="136" y="90" width="8" height="12" rx="2" fill="#fff" transform="rotate(0 140 120)"/><rect x="136" y="90" width="8" height="12" rx="2" fill="#fff" transform="rotate(45 140 120)"/><rect x="136" y="90" width="8" height="12" rx="2" fill="#fff" transform="rotate(90 140 120)"/><rect x="136" y="90" width="8" height="12" rx="2" fill="#fff" transform="rotate(135 140 120)"/><rect x="136" y="90" width="8" height="12" rx="2" fill="#fff" transform="rotate(180 140 120)"/><rect x="136" y="90" width="8" height="12" rx="2" fill="#fff" transform="rotate(225 140 120)"/><rect x="136" y="90" width="8" height="12" rx="2" fill="#fff" transform="rotate(270 140 120)"/><rect x="136" y="90" width="8" height="12" rx="2" fill="#fff" transform="rotate(315 140 120)"/></g></svg></div>
+          </article>
+
+          <article class="service-card s-menu reveal">
+            <div class="service-copy">
+              <p class="service-tag" data-i18n="menuTag">للكوفيهات والمطاعم</p>
+              <h3 data-i18n="menuTitle">المنيو الرقمي</h3>
+              <p data-i18n="menuDesc">زبونك يمسح الباركود من الطاولة، وينفتح له منيو بهوية محلك: صور واضحة، أقسام مرتبة، وأسعار محدّثة بدون إعادة طباعة.</p>
+              <ul class="ticks">
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="menuP1">تصميم بهوية محلك</span></li>
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="menuP2">عربي وإنجليزي</span></li>
+                <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="menuP3">يفتح من الجوال بدون تطبيق</span></li>
+              </ul>
+              <a class="btn btn-line btn-sm" target="_blank" rel="noopener" href="https://wa.me/966579428744?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A" data-i18n="menuBtn">اطلب منيو لمحلك</a>
+            </div>
+            <div class="service-art" aria-hidden="true"><svg viewBox="4 8 256 222"><g class="sh"><rect x="18" y="86" width="79" height="112" rx="12" fill="#fff" /><rect x="8" y="196" width="99" height="12" rx="6" fill="#A9B5CA" /></g><text x="57.5" y="107" font-size="10.5" font-weight="700" fill="#B9502C" text-anchor="middle" data-i18n="artScan">امسح المنيو</text><rect x="30" y="120" width="17" height="17" rx="2" fill="#12305E" /><rect x="33" y="123" width="11" height="11" rx="1" fill="#fff" /><rect x="35.5" y="125.5" width="6" height="6" rx="1" fill="#12305E" /><rect x="65" y="120" width="17" height="17" rx="2" fill="#12305E" /><rect x="68" y="123" width="11" height="11" rx="1" fill="#fff" /><rect x="70.5" y="125.5" width="6" height="6" rx="1" fill="#12305E" /><rect x="30" y="155" width="17" height="17" rx="2" fill="#12305E" /><rect x="33" y="158" width="11" height="11" rx="1" fill="#fff" /><rect x="35.5" y="160.5" width="6" height="6" rx="1" fill="#12305E" /><rect x="30" y="140" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="30" y="145" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="30" y="150" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="35" y="140" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="35" y="145" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="35" y="150" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="45" y="140" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="45" y="150" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="50" y="120" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="50" y="125" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="50" y="130" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="50" y="155" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="50" y="160" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="55" y="130" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="55" y="150" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="55" y="155" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="55" y="160" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="60" y="125" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="60" y="155" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="60" y="165" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="60" y="170" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="65" y="140" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="65" y="150" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="65" y="155" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="65" y="165" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="70" y="140" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="70" y="145" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="70" y="155" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="70" y="160" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="70" y="165" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="75" y="140" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="75" y="145" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="75" y="155" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="75" y="170" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="80" y="140" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="80" y="145" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="80" y="160" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="80" y="165" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><rect x="80" y="170" width="4.6" height="4.6" rx="0.8" fill="#12305E" /><g transform="rotate(5 186 120)" class="sh"><rect x="130" y="14" width="114" height="212" rx="20" fill="#04070E" stroke="#7B89A6" stroke-width="2"/><rect x="136" y="20" width="102" height="200" rx="14" fill="#F6F9FD" /><rect x="170" y="24" width="34" height="6" rx="3" fill="#04070E" /><text x="214" y="49" font-size="12" font-weight="700" fill="#12305E" text-anchor="middle" data-i18n="artMenu">المنيو</text><path d="M146 42h13M146 48h13" fill="none" stroke="#12305E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><rect x="204" y="58" width="28" height="14" rx="7" fill="#12305E" /><text x="218" y="68.5" font-size="8" font-weight="700" fill="#fff" text-anchor="middle" data-i18n="artHot">ساخن</text><rect x="173" y="58" width="28" height="14" rx="7" fill="#DCE8F4" /><text x="187" y="68.5" font-size="8" font-weight="700" fill="#12305E" text-anchor="middle" data-i18n="artCold">بارد</text><rect x="142" y="58" width="28" height="14" rx="7" fill="#DCE8F4" /><text x="156" y="68.5" font-size="8" font-weight="700" fill="#12305E" text-anchor="middle" data-i18n="artSweet">حلى</text><rect x="142" y="80" width="90" height="38" rx="9" fill="#E8F0F8" /><path d="M204 90h18l-2 15a4 4 0 0 1-4 3h-6a4 4 0 0 1-4-3Z" fill="#E88764" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M221 93h3a4 4 0 0 1 0 9h-4" fill="none" stroke="#E88764" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /><text x="185.5" y="103.5" font-size="9" font-weight="700" fill="#12305E" text-anchor="middle" data-i18n="art1">لاتيه</text><rect x="145" y="92" width="20" height="14" rx="7" fill="#B9502C" /><text x="155" y="102.5" font-size="9" font-weight="700" fill="#fff" text-anchor="middle">16</text><rect x="142" y="123" width="90" height="38" rx="9" fill="#E8F0F8" /><path d="M204 133h18l-2 15a4 4 0 0 1-4 3h-6a4 4 0 0 1-4-3Z" fill="#E88764" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M221 136h3a4 4 0 0 1 0 9h-4" fill="none" stroke="#E88764" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /><text x="185.5" y="146.5" font-size="9" font-weight="700" fill="#12305E" text-anchor="middle" data-i18n="art2">كورتادو</text><rect x="145" y="135" width="20" height="14" rx="7" fill="#B9502C" /><text x="155" y="145.5" font-size="9" font-weight="700" fill="#fff" text-anchor="middle">14</text><rect x="142" y="166" width="90" height="38" rx="9" fill="#E8F0F8" /><path d="M204 176h18l-2 15a4 4 0 0 1-4 3h-6a4 4 0 0 1-4-3Z" fill="#E88764" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M221 179h3a4 4 0 0 1 0 9h-4" fill="none" stroke="#E88764" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /><text x="185.5" y="189.5" font-size="9" font-weight="700" fill="#12305E" text-anchor="middle" data-i18n="art3">موكا</text><rect x="145" y="178" width="20" height="14" rx="7" fill="#B9502C" /><text x="155" y="188.5" font-size="9" font-weight="700" fill="#fff" text-anchor="middle">18</text></g></svg></div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section split-section" id="solutions">
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2><span data-i18n="workTitle">أعمال تقدر</span> <mark class="coral" data-i18n="workTitleHl">تجرّبها بنفسك</mark></h2>
+          <p data-i18n="workSubtitle">مشاريع حقيقية شغّالة الآن. افتحها وجرّبها قبل ما تقرر.</p>
+        </div>
+
+        <!-- مشروع: أركان الطاقة. لإضافة مشروع جديد انسخ هذا الـ article كاملًا وغيّر الفيديو والنص والرابط -->
+        <article class="project reveal">
+          <div class="project-media">
+            <div class="laptop">
+              <div class="laptop-screen">
+                <video class="loop" muted loop playsinline preload="none" poster="assets/work/arkan-tour-poster.jpg" data-src="assets/work/arkan-tour.mp4" aria-label="جولة في موقع أركان الطاقة" data-i18n-aria="arkanVideo"></video>
+              </div>
+              <div class="laptop-base"></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <p class="project-type" data-i18n="arkanType">موقع شركة</p>
+            <h3 data-i18n="arkanName">أركان الطاقة للبطاريات</h3>
+            <p data-i18n="arkanDesc">موقع متكامل لشركة بطاريات لها 8 فروع في المنطقة الشرقية، فيه أداة تعطي العميل مقاس بطارية سيارته في 3 خطوات.</p>
+            <ul class="ticks">
+              <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="arkanP1">أداة مقاس البطارية</span></li>
+              <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="arkanP2">وضع ليلي ونهاري</span></li>
+              <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="arkanP3">عربي وإنجليزي</span></li>
+              <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="arkanP4">الفروع بخرائطها</span></li>
+            </ul>
+            <a class="btn btn-secondary btn-sm" href="https://arkan-energy.com/" target="_blank" rel="noopener"><span data-i18n="visitSite">زيارة الموقع</span><svg class="ic flip"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <a class="next-project reveal" href="#quote">
+          <span><b data-i18n="nextTitle">مشروعك الجاي مكانه هنا</b><small data-i18n="nextDesc">احكِ لنا فكرتك، والاستشارة مجانية.</small></span>
+          <svg class="ic flip"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="solutions">
       <div class="container split-grid">
         <div class="section-heading reveal">
-          <div class="section-badge" data-i18n="solutionsBadge">الحلول</div>
-          <h2 data-i18n="solutionsTitle">نخدم قطاعات متعددة بحلول قابلة للتخصيص</h2>
-          <p data-i18n="solutionsDesc">لا نعتمد على قالب واحد لكل عميل. ندرس طبيعة النشاط، الجمهور المستهدف، طريقة العمل، ثم نبني الحل المناسب.</p><br>
-          <a href="#quote" class="btn btn-primary" data-i18n="solutionsBtn">ناقش فكرتك معنا</a>
+          <h2><span data-i18n="solutionsTitle">نخدم قطاعات متعددة</span> <em class="hl-c" data-i18n="solutionsTitleHl">بحلول قابلة للتخصيص</em></h2>
+          <p data-i18n="solutionsDesc">لا نعتمد على قالب واحد لكل عميل. ندرس طبيعة النشاط، الجمهور المستهدف، طريقة العمل، ثم نبني الحل المناسب.</p>
         </div>
-        <div class="industries-grid reveal">
-          <div data-i18n="industry1">التعليم والتدريب</div>
-          <div data-i18n="industry2">الصحة والعيادات</div>
-          <div data-i18n="industry3">التجارة والمتاجر</div>
-          <div data-i18n="industry4">المطاعم والكافيهات</div>
-          <div data-i18n="industry5">الشركات الناشئة</div>
-          <div data-i18n="industry6">الخدمات والمؤسسات</div>
-          <div data-i18n="industry7">المخازن والمبيعات</div>
-          <div data-i18n="industry8">العقارات والمكاتب</div>
-        </div>
+        <ul class="industries reveal">
+          <li data-i18n="industry4">المطاعم والكافيهات</li><li data-i18n="industry3">التجارة والمتاجر</li><li data-i18n="industry9">السيارات وخدماتها</li><li data-i18n="industry2">الصحة والعيادات</li><li data-i18n="industry1">التعليم والتدريب</li><li data-i18n="industry8">العقارات والمكاتب</li><li data-i18n="industry7">المخازن والمبيعات</li><li data-i18n="industry6">الخدمات والمؤسسات</li><li data-i18n="industry5">الشركات الناشئة</li>
+        </ul>
       </div>
     </section>
 
-    <section class="section" id="about">
+    <section class="section alt" id="about">
       <div class="container about-grid">
-        <div class="about-card reveal">
-          <div class="section-badge">APTIX</div>
-          <h2 data-i18n="aboutTitle">منصة برمجية ناشئة برؤية خليجية</h2>
-          <p data-i18n="aboutDesc">APTIX علامة تقنية افتراضية تهدف إلى تقديم حلول برمجية حديثة للشركات والأفراد في اليمن والسعودية ودول الخليج، مع التركيز على الوضوح، الجودة، وسهولة الاستخدام.</p>
+        <div class="reveal">
+          <h2><span data-i18n="aboutTitle">شركة برمجية تبدأ من شغلك،</span> <em class="hl" data-i18n="aboutTitleHl">لا من القالب</em></h2>
+          <p data-i18n="aboutDesc">أبتكس شركة حلول برمجية تخدم الشركات ورواد الأعمال في السعودية. نبني مواقع وتطبيقات وأنظمة حديثة، ونركز على الوضوح والجودة وسهولة الاستخدام.</p>
         </div>
-        <div class="why-grid reveal">
-          <div class="why-card"><span>01</span><h3 data-i18n="why1">حلول مخصصة وليست قوالب جاهزة</h3></div>
-          <div class="why-card"><span>02</span><h3 data-i18n="why2">تصميم متجاوب مع الجوال والكمبيوتر</h3></div>
-          <div class="why-card"><span>03</span><h3 data-i18n="why3">تطوير منظم وقابل للتوسع</h3></div>
-          <div class="why-card"><span>04</span><h3 data-i18n="why4">واجهة عربية وإنجليزية عند الحاجة</h3></div>
-        </div>
+        <ul class="why-list reveal">
+          <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="why1">حلول مخصصة وليست قوالب جاهزة</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="why2">تصميم متجاوب مع الجوال والكمبيوتر</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="why3">تطوير منظم وقابل للتوسع</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="why4">واجهة عربية وإنجليزية عند الحاجة</span></li>
+        </ul>
       </div>
     </section>
 
     <section class="section" id="process">
       <div class="container">
         <div class="section-heading reveal">
-          <div class="section-badge" data-i18n="processBadge">آلية العمل</div>
-          <h2 data-i18n="processTitle">طريقة تنفيذ واضحة تقلل الأخطاء وتزيد جودة النتيجة</h2>
+          <h2><span data-i18n="processTitle">طريقة تنفيذ واضحة تقلل الأخطاء</span> <em class="hl-c" data-i18n="processTitleHl">وتزيد جودة النتيجة</em></h2>
         </div>
-        <div class="process-grid">
-          <div class="process-card reveal"><span>01</span><h3 data-i18n="process1Title">تحليل المتطلبات</h3><p data-i18n="process1Desc">نفهم الهدف، الجمهور، الخصائص المطلوبة، ونحدد نطاق المشروع بوضوح.</p></div>
-          <div class="process-card reveal"><span>02</span><h3 data-i18n="process2Title">التصميم والتجربة</h3><p data-i18n="process2Desc">نجهز واجهات مناسبة للهوية وتجربة استخدام سهلة قبل بدء البرمجة.</p></div>
-          <div class="process-card reveal"><span>03</span><h3 data-i18n="process3Title">التطوير والاختبار</h3><p data-i18n="process3Desc">نبني المشروع ونختبره على الجوال والكمبيوتر للتأكد من الأداء والاستقرار.</p></div>
-          <div class="process-card reveal"><span>04</span><h3 data-i18n="process4Title">التسليم والدعم</h3><p data-i18n="process4Desc">نسلم النسخة النهائية مع توضيح طريقة الاستخدام وخيارات التطوير مستقبلًا.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section tech-section">
-      <div class="container">
-        <div class="section-heading reveal">
-          <div class="section-badge" data-i18n="techBadge">التقنيات</div>
-          <h2 data-i18n="techTitle">تقنيات مناسبة حسب نوع المشروع</h2>
-        </div>
-        <div class="tech-list reveal">
-          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Next.js</span><span>Flutter</span><span>Laravel</span><span>ASP.NET</span><span>Node.js</span><span>MySQL</span><span>Firebase</span><span>Appwrite</span>
+        <ol class="process reveal">
+          <li><span class="step">1</span><div><h3 data-i18n="process1Title">تحليل المتطلبات</h3><p data-i18n="process1Desc">نفهم الهدف، الجمهور، الخصائص المطلوبة، ونحدد نطاق المشروع بوضوح.</p></div></li>
+          <li><span class="step">2</span><div><h3 data-i18n="process2Title">التصميم والتجربة</h3><p data-i18n="process2Desc">نجهز واجهات مناسبة للهوية وتجربة استخدام سهلة قبل بدء البرمجة.</p></div></li>
+          <li><span class="step">3</span><div><h3 data-i18n="process3Title">التطوير والاختبار</h3><p data-i18n="process3Desc">نبني المشروع ونختبره على الجوال والكمبيوتر للتأكد من الأداء والاستقرار.</p></div></li>
+          <li><span class="step">4</span><div><h3 data-i18n="process4Title">التسليم والدعم</h3><p data-i18n="process4Desc">نسلم النسخة النهائية مع توضيح طريقة الاستخدام وخيارات التطوير مستقبلًا.</p></div></li>
+        </ol>
+        <div class="tech reveal">
+          <h3 data-i18n="techTitle">تقنيات مناسبة حسب نوع المشروع</h3>
+          <div class="tech-list" dir="ltr"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Next.js</span><span>Flutter</span><span>Laravel</span><span>ASP.NET</span><span>Node.js</span><span>MySQL</span><span>Firebase</span><span>Appwrite</span></div>
         </div>
       </div>
     </section>
 
-    <section class="section faq-section">
-      <div class="container faq-grid">
-        <div class="section-heading reveal">
-          <div class="section-badge" data-i18n="faqBadge">الأسئلة الشائعة</div>
-          <h2 data-i18n="faqTitle">أسئلة يطرحها العملاء قبل بدء المشروع</h2>
-        </div>
+    <section class="section alt" id="faq">
+      <div class="container split-grid">
+        <div class="section-heading reveal"><h2><span data-i18n="faqTitle">أسئلة يطرحها العملاء</span> <em class="hl" data-i18n="faqTitleHl">قبل بدء المشروع</em></h2></div>
         <div class="faq-list reveal">
-          <details open><summary data-i18n="faq1Q">هل تعمل APTIX مع عملاء خارج اليمن؟</summary><p data-i18n="faq1A">نعم، نستهدف اليمن والسعودية ودول الخليج، ويمكن إدارة المشروع والتواصل بالكامل عن بُعد.</p></details>
+          <details open><summary data-i18n="faq1Q">هل تخدمون كل مناطق السعودية؟</summary><p data-i18n="faq1A">نعم، نخدم المشاريع في كل مناطق المملكة، ويمكن إدارة المشروع والتواصل بالكامل عن بُعد.</p></details>
+          <details><summary data-i18n="faq5Q">كم تكلفة المشروع؟</summary><p data-i18n="faq5A">تعتمد على نوع المشروع والخصائص المطلوبة. نفهم فكرتك أولًا في استشارة مجانية، ثم نعطيك السعر بعد وضوح النطاق.</p></details>
           <details><summary data-i18n="faq2Q">هل يمكن تنفيذ مشروع مخصص بالكامل؟</summary><p data-i18n="faq2A">نعم، يمكن بناء نظام أو تطبيق حسب احتياج النشاط بدل الاعتماد على قالب جاهز.</p></details>
           <details><summary data-i18n="faq3Q">هل الموقع يدعم العربية والإنجليزية؟</summary><p data-i18n="faq3A">نعم، يمكن تصميم الموقع أو النظام بلغة واحدة أو بلغتين حسب طبيعة الجمهور المستهدف.</p></details>
         </div>
@@ -196,43 +324,39 @@
     </section>
 
     <section class="section quote-section" id="quote">
-      <div class="container quote-grid">
-        <div class="quote-content reveal">
-          <div class="section-badge" data-i18n="quoteBadge">ابدأ مناقشة المشروع</div>
-          <h2 data-i18n="quoteTitle">لديك فكرة أو مشروع؟ دعنا نفهمها أولًا</h2>
+      <div class="ring" aria-hidden="true"></div>
+      <div class="container split-grid quote-grid">
+        <div class="reveal">
+          <h2><span data-i18n="quoteTitle">لديك فكرة أو مشروع؟</span> <mark data-i18n="quoteTitleHl">دعنا نفهمها أولًا</mark></h2>
           <p data-i18n="quoteDesc">شاركنا فكرة المشروع والمتطلبات الأولية، وسنبدأ بمناقشة التفاصيل معك بهدوء قبل الحديث عن التكلفة. السعر يأتي في المرحلة الأخيرة بعد وضوح النطاق والخصائص المطلوبة.</p>
           <div class="contact-pills">
-            <a href="https://wa.me/967780595696" target="_blank" rel="noopener">WhatsApp: +967 780 595 696</a>
-            <a href="mailto:hello@aptix.dev">hello@aptix.dev</a>
+            <a class="wa" href="https://wa.me/966579428744" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg><span dir="ltr">0579428744</span></a>
+            <a href="mailto:hello@aptix.dev"><svg class="ic"><use href="#i-mail"/></svg><span dir="ltr">hello@aptix.dev</span></a>
+            <a href="https://www.instagram.com/aptix.io/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-insta"/></svg><span dir="ltr">@aptix.io</span></a>
           </div>
         </div>
         <form class="quote-form reveal" id="quoteForm">
           <div class="form-row">
-            <input name="name" data-i18n-placeholder="formName" placeholder="الاسم" required>
-            <input name="company" data-i18n-placeholder="formCompany" placeholder="اسم الشركة / النشاط">
+            <input name="name" autocomplete="name" data-i18n-placeholder="formName" placeholder="الاسم" required>
+            <input name="company" autocomplete="organization" data-i18n-placeholder="formCompany" placeholder="اسم الشركة / النشاط">
           </div>
-
           <div class="form-row">
-            <input name="whatsapp" data-i18n-placeholder="formPhone" placeholder="رقم الواتساب" required>
-            <input name="email" type="email" data-i18n-placeholder="formEmail" placeholder="البريد الإلكتروني">
+            <input name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" data-i18n-placeholder="formPhone" placeholder="رقم الواتساب" required>
+            <input name="email" type="email" autocomplete="email" data-i18n-placeholder="formEmail" placeholder="البريد الإلكتروني">
           </div>
-
-          <select name="projectType" data-i18n-label="formProject" required>
+          <select name="projectType" data-i18n-aria="formProject" aria-label="نوع المشروع" required>
             <option value="" data-i18n="formProject">نوع المشروع</option>
             <option value="موقع إلكتروني" data-i18n="optWebsite">موقع إلكتروني</option>
-            <option value="تطبيق جوال" data-i18n="optMobile">تطبيق جوال</option>
-            <option value="تطبيق سطح مكتب" data-i18n="optDesktop">تطبيق سطح مكتب</option>
+            <option value="منيو رقمي" data-i18n="optMenu">منيو رقمي</option>
             <option value="متجر إلكتروني" data-i18n="optStore">متجر إلكتروني</option>
+            <option value="تطبيق جوال" data-i18n="optMobile">تطبيق جوال</option>
             <option value="نظام إدارة" data-i18n="optSystem">نظام إدارة</option>
+            <option value="تطبيق سطح مكتب" data-i18n="optDesktop">تطبيق سطح مكتب</option>
             <option value="حل تقني آخر" data-i18n="optOther">حل تقني آخر</option>
           </select>
-
-          <textarea name="message" rows="5" data-i18n-placeholder="formDetails" placeholder="اكتب وصفًا مختصرًا للمشروع" required></textarea>
-
+          <textarea name="message" rows="4" data-i18n-placeholder="formDetails" placeholder="اكتب وصفًا مختصرًا للمشروع" required></textarea>
           <button class="btn btn-primary" type="submit" data-i18n="formBtn">إرسال تفاصيل المشروع</button>
-
-          <p class="form-note" id="formNote" data-i18n="formNote">
-          </p>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
@@ -241,25 +365,25 @@
   <footer class="footer">
     <div class="container footer-grid">
       <div class="footer-brand">
-        <img src="assets/aptix-logo.png" alt="APTIX" />
-        <p data-i18n="footerTagline">تجارب رقمية احترافية للشركات ورواد الأعمال في اليمن والسعودية والخليج.</p>
+        <img src="assets/aptix-logo.png" alt="APTIX" width="523" height="109" loading="lazy" />
+        <p data-i18n="footerTagline">حلول رقمية احترافية للشركات ورواد الأعمال في السعودية.</p>
       </div>
       <div class="footer-links">
         <h4 data-i18n="footerLinksTitle">روابط سريعة</h4>
         <a href="#services" data-i18n="navServices">الخدمات</a>
-        <a href="#solutions" data-i18n="navSolutions">الحلول</a>
+        <a href="#work" data-i18n="navWork">أعمالنا</a>
         <a href="#process" data-i18n="navProcess">آلية العمل</a>
-        <a href="#quote" data-i18n="navQuote">ابدأ مناقشة المشروع</a>
+        <a href="#quote" data-i18n="navQuote">ابدأ مشروعك</a>
       </div>
-      <div class="footer-contact">
+      <div class="footer-links">
         <h4 data-i18n="footerContactTitle">تواصل معنا</h4>
-        <a href="https://wa.me/967780595696" target="_blank" rel="noopener">+967 780 595 696</a>
+        <a href="https://wa.me/966579428744" target="_blank" rel="noopener"><span dir="ltr">0579428744</span></a>
         <a href="mailto:hello@aptix.dev">hello@aptix.dev</a>
-        <a href="https://www.instagram.com/aptix.co/?utm_source=ig_web_button_share_sheet">instagram</a>
-        <span data-i18n="footerMarkets">نخدم اليمن، السعودية ودول الخليج</span>
+        <a href="https://www.instagram.com/aptix.io/" target="_blank" rel="noopener"><span dir="ltr">@aptix.io</span></a>
+        <span data-i18n="footerMarkets">نخدم كل مناطق السعودية</span>
       </div>
     </div>
-    <div class="footer-bottom">© 2026 APTIX. All rights reserved.</div>
+    <div class="footer-bottom" dir="ltr">© 2026 APTIX. All rights reserved.</div>
   </footer>
 
   <script src="script.js"></script>
